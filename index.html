@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Muller.Lash.Brow</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background: #f8f5f0;
+      color: #201d1a;
+      line-height: 1.6;
+    }
+
+    header {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 20px;
+      background: #201d1a;
+      color: #f8f5f0;
+    }
+
+    .hero {
+      max-width: 850px;
+    }
+
+    .small-title {
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      font-size: 13px;
+      margin-bottom: 25px;
+      color: #c9a96e;
+    }
+
+    h1 {
+      font-size: clamp(48px, 9vw, 90px);
+      font-weight: normal;
+      letter-spacing: 2px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      font-style: italic;
+      margin-bottom: 40px;
+      color: #ddd5ca;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 15px 35px;
+      border: 1px solid #c9a96e;
+      color: #f8f5f0;
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 12px;
+      transition: 0.3s;
+    }
+
+    .button:hover {
+      background: #c9a96e;
+      color: #201d1a;
+    }
+
+    section {
+      padding: 90px 25px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 38px;
+      font-weight: normal;
+      margin-bottom: 55px;
+    }
+
+    .section-title::after {
+      content: "";
+      display: block;
+      width: 60px;
+      height: 1px;
+      background: #c9a96e;
+      margin: 20px auto;
+    }
+
+    .about {
+      text-align: center;
+      max-width: 750px;
+      margin: auto;
+      font-size: 18px;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .service {
+      background: white;
+      padding: 40px 25px;
+      text-align: center;
+      border: 1px solid #e5ded4;
+      min-height: 180px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .service h3 {
+      font-size: 21px;
+      font-weight: normal;
+      letter-spacing: 1px;
+    }
+
+    .contact {
+      background: #201d1a;
+      color: #f8f5f0;
+      text-align: center;
+      max-width: none;
+    }
+
+    .contact p {
+      margin-bottom: 30px;
+      font-size: 18px;
+    }
+
+    footer {
+      background: #151311;
+      color: #aaa;
+      text-align: center;
+      padding: 25px;
+      font-size: 12px;
+      letter-spacing: 1px;
+    }
+
+    @media (max-width: 600px) {
+      section {
+        padding: 65px 20px;
+      }
+
+      .section-title {
+        font-size: 32px;
+      }
+
+      .service {
+        min-height: 150px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="hero">
+
+      <div class="small-title">
+        Beauty Studio
+      </div>
+
+      <h1>Muller.Lash.Brow</h1>
+
+      <p>
+        La bellezza naturale, esaltata con eleganza.
+      </p>
+
+      <a href="#servizi" class="button">
+        Scopri i servizi
+      </a>
+
+    </div>
+  </header>
+
+
+  <section>
+
+    <h2 class="section-title">
+      Chi sono
+    </h2>
+
+    <div class="about">
+
+      <p>
+        Benvenuta da Muller.Lash.Brow.
+        Un ambiente dedicato alla bellezza di ciglia e sopracciglia,
+        dove precisione, eleganza e cura dei dettagli si incontrano.
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <section id="servizi">
+
+    <h2 class="section-title">
+      Servizi
+    </h2>
+
+    <div class="services">
+
+      <div class="service">
+        <h3>Extension ciglia</h3>
+      </div>
+
+      <div class="service">
+        <h3>Laminazione ciglia</h3>
+      </div>
+
+      <div class="service">
+        <h3>
+          Laminazione sopracciglia<br>
+          + colorazione con tinta<br>
+          + epilazione
+        </h3>
+      </div>
+
+      <div class="service">
+        <h3>Henné sopracciglia</h3>
+      </div>
+
+      <div class="service">
+        <h3>Trucco semipermanente sopracciglia</h3>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <section class="contact">
+
+    <h2 class="section-title">
+      Prenota il tuo appuntamento
+    </h2>
+
+    <p>
+      Scrivimi per informazioni e disponibilità.
+    </p>
+
+    <a
+      href="https://wa.me/393518064518"
+      class="button"
+      target="_blank"
+    >
+      Contattami su WhatsApp
+    </a>
+
+  </section>
+
+
+  <footer>
+    © 2026 Muller.Lash.Brow
+  </footer>
+
+</body>
+</html>
